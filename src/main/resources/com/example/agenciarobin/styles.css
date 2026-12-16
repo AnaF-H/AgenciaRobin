@@ -1,0 +1,19 @@
+.titulo {
+    -fx-font-size: 28px;
+    -fx-font-weight: bold;
+}
+
+.boton {
+    -fx-background-color: black;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.titulo-seccion {
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.mensaje-error {
+    -fx-text-fill: #b00020;
+}

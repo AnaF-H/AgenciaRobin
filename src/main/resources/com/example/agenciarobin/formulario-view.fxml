@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.example.agenciarobin.controller.FormularioController"
+      spacing="15.0" prefWidth="780.0">
+    <padding>
+        <Insets top="15.0" right="15.0" bottom="15.0" left="15.0"/>
+    </padding>
+
+    <HBox spacing="30.0">
+        <VBox spacing="8.0">
+            <Label text="Datos del ayudante" styleClass="titulo-seccion"/>
+            <GridPane hgap="10.0" vgap="8.0">
+                <Label text="Tipo" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbTipo" prefWidth="200.0" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Código (AYU-000)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtCodigo" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Alias" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtAlias" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Años de experiencia (0 a 30)" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtAnios" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Casos resueltos (0 a 500)" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtCasos" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                <Label text="Estado" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbEstado" prefWidth="200.0" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+            </GridPane>
+
+            <Label text="Héroe" styleClass="titulo-seccion"/>
+            <GridPane hgap="10.0" vgap="8.0">
+                <Label text="Héroe registrado" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <ComboBox fx:id="cmbHeroe" prefWidth="200.0" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <CheckBox fx:id="chkHeroeNuevo" text="Registrar un héroe nuevo"
+                          GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Alias del héroe" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtHeroeAlias" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Ciudad" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtHeroeCiudad" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Nivel de amenaza (1 a 5)" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtHeroeAmenaza" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+
+        <VBox spacing="8.0">
+            <Label text="Datos propios del tipo" styleClass="titulo-seccion"/>
+            <GridPane hgap="10.0" vgap="8.0">
+                <Label text="Intelecto: nivel de estrategia (1 a 10)" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtEstrategia" prefWidth="80.0" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+                <Label text="Intelecto: defensa (1 a 10)" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtDefensa" prefWidth="80.0" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+                <Label text="Fuerza Bruta: resistencia (50 a 500)" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtResistencia" prefWidth="80.0" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+                <Label text="Fuerza Bruta: manejo de armas (1 a 10)" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtManejoArmas" prefWidth="80.0" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+                <Label text="Liderazgo: nivel de liderazgo (1 a 10)" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtLiderazgo" prefWidth="80.0" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+                <Label text="Liderazgo: agilidad (1 a 10)" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtAgilidad" prefWidth="80.0" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+                <Label text="Artes Marciales: nivel de combate (1 a 10)" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtCombate" prefWidth="80.0" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+                <Label text="Artes Marciales: disciplina (1 a 10)" GridPane.rowIndex="7" GridPane.columnIndex="0"/>
+                <TextField fx:id="txtDisciplina" prefWidth="80.0" GridPane.rowIndex="7" GridPane.columnIndex="1"/>
+            </GridPane>
+        </VBox>
+    </HBox>
+
+    <HBox spacing="10.0" alignment="CENTER_RIGHT">
+        <Button text="Guardar" onAction="#guardar" styleClass="boton"/>
+        <Button text="Cancelar" onAction="#cancelar" styleClass="boton"/>
+    </HBox>
+    <Label fx:id="lblError" styleClass="mensaje-error" wrapText="true"/>
+</VBox>

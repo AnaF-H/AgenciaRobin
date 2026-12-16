@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane prefHeight="550.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.agenciarobin.controller.BatController">
+    <padding>
+        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+    </padding>
+
+    <top>
+        <VBox spacing="10.0">
+            <padding>
+                <Insets bottom="10.0" />
+            </padding>
+            <Label styleClass="titulo" text="Agencia Robin" />
+            <HBox alignment="CENTER_LEFT" spacing="10.0">
+                <Label text="Buscar:" />
+                <TextField fx:id="txtBuscar" prefWidth="300.0" promptText="Codigo o alias del heroe" />
+            <ImageView fitHeight="98.0" fitWidth="164.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@Robins.jpg" />
+               </image>
+            </ImageView>
+            </HBox>
+        </VBox>
+    </top>
+
+    <center>
+        <TableView fx:id="tablaAyudantes">
+            <columns>
+                <TableColumn fx:id="colCodigo" prefWidth="90.0" text="Codigo" />
+                <TableColumn fx:id="colAlias" prefWidth="130.0" text="Alias" />
+                <TableColumn fx:id="colTipo" prefWidth="140.0" text="Tipo" />
+                <TableColumn fx:id="colHeroe" prefWidth="140.0" text="Heroe" />
+                <TableColumn fx:id="colEstado" prefWidth="120.0" text="Estado" />
+                <TableColumn fx:id="colPago" prefWidth="140.0" text="Pago por misionn" />
+            </columns>
+        </TableView>
+    </center>
+
+    <bottom>
+        <VBox spacing="10.0">
+            <padding>
+                <Insets top="10.0" />
+            </padding>
+            <HBox alignment="CENTER_RIGHT" spacing="10.0">
+                <Button onAction="#abrirNuevo" styleClass="boton" text="Nuevo" />
+                <Button onAction="#abrirEditar" styleClass="boton" text="Editar" />
+                <Button onAction="#eliminar" styleClass="boton" text="Eliminar" />
+            </HBox>
+            <Label fx:id="lblMensaje" />
+        </VBox>
+    </bottom>
+</BorderPane>
