@@ -18,7 +18,7 @@ public class AyudanteDAO {
 
     private final HeroeDAO heroeDAO = new HeroeDAO();
 
-    // ---------- LEER ----------
+    // ---- leer
 
     public List<Ayudante> obtenerTodos() throws SQLException {
         List<Ayudante> lista = new ArrayList<>();
@@ -105,7 +105,7 @@ public class AyudanteDAO {
         }
     }
 
-    // ---------- INSERTAR ----------
+    // ---- Insertar
 
     public void insertar(Ayudante ayudante) throws SQLException {
         String sql = "INSERT INTO ayudante (codigo, alias, anios_experiencia, casos_resueltos, "
@@ -177,7 +177,7 @@ public class AyudanteDAO {
             }
         }
     }
-    // ---------- ELIMINAR ----------
+    // ----- Eliminar
 
     public void eliminar(String codigo) throws SQLException {
         try (Connection conn = ConexionBD.conectar()) {
@@ -196,7 +196,7 @@ public class AyudanteDAO {
         }
     }
 
-    // ---------- ACTUALIZAR ----------
+    // ---- actaulizar
 
     public void actualizar(Ayudante ayudante) throws SQLException {
         String sql = "UPDATE ayudante SET alias = ?, anios_experiencia = ?, casos_resueltos = ?, "
